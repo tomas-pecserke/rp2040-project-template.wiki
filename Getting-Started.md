@@ -1,3 +1,26 @@
+## Prerequisites
+
+1) [Install Git](#install-git)
+1) [Install the Toolchain](#install-the-toolchain)
+
+### Install Git
+
+#### Linux (Debian / Ubuntu)
+
+```shell
+sudo apt update
+sudo apt install git
+```
+
+### Install the Toolchain
+
+#### Linux (Debian / Ubuntu)
+
+```shell
+sudo apt update
+sudo apt install build-essential cmake gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib
+```
+
 ### Create a new project from the template
 
 #### Using GitHub templates
@@ -8,19 +31,19 @@ See [Creating a repository from a template] for more detailed instructions.
 
 1) Go to the RP2040 Project Template repository page [GitHub repository].
 1) Above the file list, click `Use this template`.
-2) Select `Create a new repository`.<br/>
+1) Select `Create a new repository`.<br/>
    ![Use this template button][template-button]
-3) Use the `Owner` dropdown menu to select the account you want to own the repository.
+1) Use the `Owner` dropdown menu to select the account you want to own the repository.
    ![Screenshot of the owner menu for a new GitHub repository][repository-owner]
-4) Type a name for your repository, and an optional description.
+1) Type a name for your repository, and an optional description.
    ![Screenshot of a the first step in creating a GitHub repository][repository-name]
-5) Choose a repository visibility. For more information, see "[About repositories]".
-6) Leave `Include all branches` unchecked.
+1) Choose a repository visibility. For more information, see "[About repositories]".
+1) Leave `Include all branches` unchecked.
    We use other branches for development od future versions of the template.
-7) Optionally, if the personal account or organization in which you're creating 
+1) Optionally, if the personal account or organization in which you're creating 
    uses any GitHub Apps from GitHub Marketplace,
    select any apps you'd like to use in the repository.
-8) Click `Create repository from template`.
+1) Click `Create repository from template`.
 
 ##### GitHub - CLI
 
