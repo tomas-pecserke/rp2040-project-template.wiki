@@ -5,11 +5,31 @@
 
 ### Install Git
 
-#### Linux (Debian / Ubuntu)
+#### Linux
+
+##### Debian / Ubuntu
 
 ```shell
 sudo apt update
 sudo apt install git
+```
+
+##### Fedora
+
+```shell
+sudo dnf install git
+```
+
+#### Windows
+
+##### GUI
+
+Download and install the latest Git version from https://git-scm.com/download/win.
+
+##### CLI
+
+```powershell
+winget install --id Git.Git -e --source winget
 ```
 
 ### Install the Toolchain
