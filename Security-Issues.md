@@ -1,6 +1,6 @@
-This document explains how RP2040 Project Template security issues are handled by the development team (RP2040 Project Template being the code hosted on the `tomas-pecserke/rp2040-project-template` [Git repository][repo]).
+This document explains how RP2040 Project Template security issues are handled by the development team.
 
-## Reporting a Security Issue
+## Reporting a Vulnerability
 
 If you think that you have found a security issue in RP2040 Project Template,
 don't use the bug tracker and don't publish it publicly.
@@ -27,9 +27,9 @@ For each report, we first try to confirm the vulnerability.
 When it is confirmed, the core team works on a solution following these steps:
 
 1) Send an acknowledgment to the reporter;
-2) Work on a patch;
-3) Get a CVE identifier from [mitre.org](https://cveform.mitre.org/);
-4) Write a security announcement for the project [discussions] page about the vulnerability.
+1) Work on a patch;
+1) Get a CVE identifier from [mitre.org](https://cveform.mitre.org/);
+1) Write a security announcement for the project [Security Advisories][security-advisories] page about the vulnerability.
    This post should contain the following information:
     - a title that always include the "Security release" string;
     - a description of the vulnerability;
@@ -38,10 +38,10 @@ When it is confirmed, the core team works on a solution following these steps:
     - how to patch/upgrade/workaround affected applications;
     - the CVE identifier;
     - credits.
-5) Send the patch and the announcement to the reporter for review;
-6) Apply the patch to all maintained versions of the project;
-7) Release new versions for all affected versions;
-8) Publish the post on the project [discussions] page (it must also be added to the `Security Advisories` category);
+1) Send the patch and the announcement to the reporter for review;
+1) Apply the patch to all maintained versions of the project;
+1) Release new versions for all affected versions;
+1) Publish the post on the project [Security Advisories][security-advisories] page;
 
 > Releases that include security issues should not be done on Saturday or Sunday, 
 > except if the vulnerability has been publicly posted.
@@ -77,7 +77,7 @@ As of today, the following projects have validated this process and are part of 
 
 -
 
-> If you believe your project should be on the list, send a message to RP2040 Project Template to **rp2040-template@pm.me**.
+> If you believe your project should be on the list, please get in touch with our team with an email to **rp2040-template@pm.me**.
 
 ## Issue Severity
 
@@ -139,9 +139,8 @@ The score for Affected Projects is capped at 4.*
 
 ## Security Advisories
 
-Check the [Security Advisories][security-advisories] discussion category
-for a list of all security vulnerabilities that were fixed in RP2040 Project Template releases.
+Check the [Security Advisories][security-advisories] page for a list of all security vulnerabilities
+that were fixed in RP2040 Project Template releases.
 
-[repo]: https://github.com/tomas-pecserke/rp2040-project-template
 [discussions]: https://github.com/tomas-pecserke/rp2040-project-template/discussions
-[security-advisories]: https://github.com/tomas-pecserke/rp2040-project-template/discussions/categories/security-advisories
+[security-advisories]: https://github.com/tomas-pecserke/rp2040-project-template/security/advisories
