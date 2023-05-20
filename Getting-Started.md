@@ -34,12 +34,37 @@ winget install --id Git.Git -e --source winget
 
 ### Install the Toolchain
 
-#### Linux (Debian / Ubuntu)
+#### Linux
+
+##### Debian / Ubuntu
 
 ```shell
 sudo apt update
-sudo apt install build-essential cmake gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib
+sudo apt install build-essential \
+  cmake \
+  gcc-arm-none-eabi \
+  libnewlib-arm-none-eabi \
+  libstdc++-arm-none-eabi-newlib
 ```
+
+##### Fedora
+
+```shell
+sudo dnf install gcc-arm-linux-gnu \
+  arm-none-eabi-gcc-cs-c++ \
+  arm-none-eabi-gcc-cs \
+  arm-none-eabi-binutils \
+  arm-none-eabi-newlib
+```
+
+#### Windows
+
+Download and install:
+
+- [ARM GNU Toolchain](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
+- [CMake](https://cmake.org/download/)
+- [Build Tools for Visual Studio 2019](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019)
+- [Python 3.9](https://www.python.org/downloads/windows/)
 
 ### Create a new project from the template
 
