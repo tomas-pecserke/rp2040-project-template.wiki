@@ -101,6 +101,19 @@ gh repo create <name> --template tomas-pecserke/rp2040-project-template [flags]
 # gh repo create rp2040_example --template tomas-pecserke/rp2040-project-template --private --clone
 ```
 
+#### Using git clone
+
+1) Clone the repository.
+```shell
+git clone <project_path> https://github.com/tomas-pecserke/rp2040-project-template
+```
+2) Delete `.git` directory.
+
+#### Using source code ZIP archive
+
+1) Download the source code ZIP form [the latest release](https://github.com/tomas-pecserke/rp2040-project-template/releases/latest).
+1) Extract the ZIP archive to the project path.
+
 [GitHub repository]: https://github.com/tomas-pecserke/rp2040-project-template
 [Creating a repository from a template]: https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template
 [About repositories]: https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories#about-repository-visibility
