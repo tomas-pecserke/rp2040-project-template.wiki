@@ -28,11 +28,15 @@ See [gh repo create] manual for more information.
 
 ```shell
 gh repo create <name> --template tomas-pecserke/rp2040-project-template [flags]
+
 # Examples:
 # gh repo create rp2040_example --template tomas-pecserke/rp2040-project-template --private --clone
 ```
 
 [GitHub repository]: https://github.com/tomas-pecserke/rp2040-project-template
+[Creating a repository from a template]: https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template
+[About repositories]: https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories#about-repository-visibility
+[gh repo create]: https://cli.github.com/manual/gh_repo_create
 
 [template-button]: https://docs.github.com/assets/cb-77734/mw-1440/images/help/repository/use-this-template-button.webp
 [repository-owner]: https://docs.github.com/assets/cb-26658/mw-1440/images/help/repository/create-repository-owner.webp
