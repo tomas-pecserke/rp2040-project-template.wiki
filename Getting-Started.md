@@ -1,0 +1,39 @@
+### Create a new project from the template
+
+#### Using GitHub templates
+
+See [Creating a repository from a template] for more detailed instructions.
+
+##### GitHub - Web
+
+1) Go to the RP2040 Project Template repository page [GitHub repository].
+1) Above the file list, click `Use this template`.
+2) Select `Create a new repository`.<br/>
+   ![Use this template button][template-button]
+3) Use the `Owner` dropdown menu to select the account you want to own the repository.
+   ![Screenshot of the owner menu for a new GitHub repository][repository-owner]
+4) Type a name for your repository, and an optional description.
+   ![Screenshot of a the first step in creating a GitHub repository][repository-name]
+5) Choose a repository visibility. For more information, see "[About repositories]".
+6) Leave `Include all branches` unchecked.
+   We use other branches for development od future versions of the template.
+7) Optionally, if the personal account or organization in which you're creating 
+   uses any GitHub Apps from GitHub Marketplace,
+   select any apps you'd like to use in the repository.
+8) Click `Create repository from template`.
+
+##### GitHub - CLI
+
+See [gh repo create] manual for more information.
+
+```shell
+gh repo create <name> --template tomas-pecserke/rp2040-project-template [flags]
+# Examples:
+# gh repo create rp2040_example --template tomas-pecserke/rp2040-project-template --private --clone
+```
+
+[GitHub repository]: https://github.com/tomas-pecserke/rp2040-project-template
+
+[template-button]: https://docs.github.com/assets/cb-77734/mw-1440/images/help/repository/use-this-template-button.webp
+[repository-owner]: https://docs.github.com/assets/cb-26658/mw-1440/images/help/repository/create-repository-owner.webp
+[repository-name]: https://docs.github.com/assets/cb-61138/mw-1440/images/help/repository/create-repository-name.webp
